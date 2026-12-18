@@ -4,7 +4,7 @@
 
 I recently completed the **Data Analytics Bootcamp at [atomcamp](https://www.atomcamp.com/data-analytics-bootcamp/)** (2026), a 3-month program covering Excel, SQL, Power BI, Python and statistics.
 
-I work end to end: cleaning data in Power Query and SQL, building star-schema models, writing DAX measures, exploring data in Python and presenting findings in interactive Power BI reports.
+I work end to end: cleaning data in Power Query and SQL, building star-schema models, writing DAX measures, exploring data in Python and presenting findings in interactive Power BI reports. I'm now expanding into the wider Microsoft Power Platform.
 
 📍 Pakistan
 
@@ -53,7 +53,8 @@ Excel (Power Query, Power Pivot) · SQL · Power BI & DAX · Python (NumPy, pand
 
 ## 🌱 Currently Working On
 
-- A Python exploratory data analysis project with pandas and Matplotlib
+- Exploring the Microsoft Power Platform: **Power Automate**, **Power Apps**, **Power Pages** and **Copilot Studio**
+- Learning how to connect automated workflows, business apps and AI agents with Power BI reporting
 
 ---
 
